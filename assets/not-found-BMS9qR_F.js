@@ -1,0 +1,1 @@
+import{w as o,j as t}from"./jsx-runtime-42N2nfwu.js";import{N as n}from"./not-found-3jF7cKru.js";import{n as r}from"./seo-ETXcQ3dx.js";import"./search-form-B46fczGO.js";function i(){return r()}const p=o(function(){return t.jsx(n,{})});export{p as default,i as meta};

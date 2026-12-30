@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- 由 小虎软件库/android/app/src/main/res/drawable/ic_launcher_{background,foreground}.xml 转换 -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF7EC"/>
+      <stop offset="1" stop-color="#FFE2C2"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  <path fill="#E8660A" d="M28.5,37a7.5,7.5 0 1 0 15,0a7.5,7.5 0 1 0 -15,0z M64.5,37a7.5,7.5 0 1 0 15,0a7.5,7.5 0 1 0 -15,0z"/>
+  <path fill="#3B2314" d="M32,37a4,4 0 1 0 8,0a4,4 0 1 0 -8,0z M68,37a4,4 0 1 0 8,0a4,4 0 1 0 -8,0z"/>
+  <path fill="#FF8A1F" d="M29,58a25,22 0 1 0 50,0a25,22 0 1 0 -50,0z"/>
+  <path fill="#FFFFFF" d="M42,69a12,8.5 0 1 0 24,0a12,8.5 0 1 0 -24,0z"/>
+  <path fill="none" stroke="#3B2314" stroke-width="2.8" stroke-linecap="round" d="M47.5,41.5h13 M49,46.5h10 M47,51.5h14 M54,41.5v10 M30.5,54.5l6.5,1.8 M30,61l6.5,-0.4 M77.5,54.5l-6.5,1.8 M78,61l-6.5,-0.4"/>
+  <path fill="#3B2314" d="M41.2,58a2.9,2.9 0 1 0 5.8,0a2.9,2.9 0 1 0 -5.8,0z M61,58a2.9,2.9 0 1 0 5.8,0a2.9,2.9 0 1 0 -5.8,0z M50.6,62.5h6.8a1.2,1.2 0 0 1 0.9,2l-3.4,3.6a1.2,1.2 0 0 1 -1.8,0l-3.4,-3.6a1.2,1.2 0 0 1 0.9,-2z"/>
+  <path fill="none" stroke="#3B2314" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M54,68v2.4 M54,70.4c-1,1.9 -3.6,2.3 -5,0.8 M54,70.4c1,1.9 3.6,2.3 5,0.8"/>
+</svg>
